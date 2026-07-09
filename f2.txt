@@ -1,2 +1,2 @@
 branching
-updated in hotfix
+updated in feature

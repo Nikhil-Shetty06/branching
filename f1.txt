@@ -1,2 +1,2 @@
-new branch
-updated in hotfix
+new branching
+updated in feature
